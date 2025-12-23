@@ -20,13 +20,13 @@ Setup is a fairly simple one-time process, and it's easy to add/remove channels.
 4) Click the ``Copy`` button and save that token somewhere. **DO NOT GIVE ANYONE ELSE THAT TOKEN.**
 5) Scroll down a bit and turn on ``Message Content Intent`` so that your bot can read messages.
 <img width="1432" height="101" alt="image" src="https://github.com/user-attachments/assets/dda1087c-e44c-404e-b6ac-4b0606791bad" />
-5) Click ``Installation`` on the left, then click the copy button under ``Install Link``. Paste the link into your browser and add the bot to the server you made above. *Do not add it to a user.*
 
-
+5) Click ``Installation`` on the left, then click the copy button under ``Install Link``. Paste the link into your browser and add the bot to the server you made above. _Do not add it to a user._
 <img width="1456" height="219" alt="image" src="https://github.com/user-attachments/assets/db0c2803-681e-47ee-8c35-999d82d5e262" />
+6) Your bot should now have joined your server. Congratulations, you've completed the one-time setup! \o/
 
 
 # Adding channels
 1) Right click/long press on the channel you want to use and select ``Copy Channel ID``. Open the Yapper config window with ``/yapper`` and paste the channel ID in the ``Channel ID`` box. Select a channel type and hit ``Add``. You should see it appear in the table above.
 <img width="482" height="54" alt="image" src="https://github.com/user-attachments/assets/28296e02-1084-4155-8412-eb2e44eb9c33" />
-2) Messages from that chat channel should start appearing in your discord. 
+2) Messages from that chat channel should start appearing in your discord. To send text back to the game, simply respond in the discord channel.
