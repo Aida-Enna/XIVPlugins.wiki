@@ -1,6 +1,6 @@
 The way Yapper works is deceptively simple. It sends text from a chat channel you specify (like FC, Linkshell 1, CWLS 3, NN) to a discord channel. Then, if you want to reply back, you just send your message in the same discord channel. It sends it back ingame just as if you had typed it in game!
 
-Setup is a fairly simple one-time process, and it's easy to add/remove channels.
+Setup is a  one-time process, and afterwards it's easy to add/remove channels.
 
 # One-Time Setup
 
@@ -9,7 +9,7 @@ Setup is a fairly simple one-time process, and it's easy to add/remove channels.
 2) Create a seperate channel for each chat channel to wish to relay. For example, if I want to chat in FC chat and CWL1 (Cross World Link Shell 1), I might make these channel:
 <img width="128" height="61" alt="image" src="https://github.com/user-attachments/assets/9d47f40e-1ce1-4590-b4aa-7990fd7499b1" />
 
-3) Enable Developer Mode in discord. User Settings -> Advanced -> Developer Mode (this works on both mobile and desktop).
+3) Enable ``Developer Mode`` in discord. ``User Settings -> Advanced -> Developer Mode`` (this works on both mobile and desktop).
 
 ## Setting up your Discord Bot
 1) [Login with your discord account here](https://discord.com/developers/applications), then click ``New Application`` on the top right.
@@ -29,4 +29,7 @@ Setup is a fairly simple one-time process, and it's easy to add/remove channels.
 # Adding channels
 1) Right click/long press on the channel you want to use and select ``Copy Channel ID``. Open the Yapper config window with ``/yapper`` and paste the channel ID in the ``Channel ID`` box. Select a channel type and hit ``Add``. You should see it appear in the table above.
 <img width="482" height="54" alt="image" src="https://github.com/user-attachments/assets/28296e02-1084-4155-8412-eb2e44eb9c33" />
+
 2) Messages from that chat channel should start appearing in your discord. To send text back to the game, simply respond in the discord channel.
+
+You can add as many channels as you like, although you won't be able to respond in any of them that don't allow that sort of thing (like the NPC Dialogue channel). You can delete channels by using the ``Delete`` button in the configuration page.
