@@ -23,8 +23,9 @@ Setup is a  one-time process, and afterwards it's easy to add/remove channels.
 
 5) Click ``Installation`` on the left, then click the copy button under ``Install Link``. Paste the link into your browser and add the bot to the server you made above. _Do not add it to a user._
 <img width="1456" height="219" alt="image" src="https://github.com/user-attachments/assets/db0c2803-681e-47ee-8c35-999d82d5e262" />
-6) Your bot should now have joined your server. Congratulations, you've completed the one-time setup! \o/
+6) Your bot should now have joined your server. Open the yapper config with ``/yapper`` and paste that token from step 4 into ``Enter your bot token`` box. Then go back to Discord, right click/long press on yourself, and hit ``Copy User ID``. Paste that into the ``Enter your Discord ID`` box and hit save.
 
+Congratulations, you've completed the one-time setup of Yapper! \o/
 
 # Adding channels
 1) Right click/long press on the channel you want to use and select ``Copy Channel ID``. Open the Yapper config window with ``/yapper`` and paste the channel ID in the ``Channel ID`` box. Select a channel type and hit ``Add``. You should see it appear in the table above.
